@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><meta name="theme-color" content="#6750a4"><title>Viber Chat</title><link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css"><style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#fff}body{font-family:sans-serif}</style></head><body>
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script><script>
+const botId="6d6f6b98-6068-47e6-889a-4104f7bf5d8b"; const baseUrl="https://vdk-viber-runtime-prod.bot.botpress.host";
+fetch(`${baseUrl}/edge/bots/${botId}/config`).then(r=>{if(!r.ok)throw new Error(`Config request failed: ${r.status}`);return r.json()}).then(({webchat})=>{if(!webchat)throw new Error("Missing webchat config");VdkEdgeWebchat.mount({...webchat,mode:"standalone",baseUrl,botId})}).catch(e=>{document.body.innerHTML='<div style="padding:24px;text-align:center">اتصال به دستیار ممکن نشد. اینترنت را بررسی کنید و دوباره تلاش کنید.</div>';console.error(e)});
+</script></body></html>
